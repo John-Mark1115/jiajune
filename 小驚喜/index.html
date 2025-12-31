@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>家㚬新年快樂!!! | 2026</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 1. 系統進入通知 -->
+    <div id="entry-notice">
+        <div class="notice-content">
+            <div class="notice-icon">✦</div>
+            <p class="notice-title">🌠通往嶄新的 2026 !</p>
+            <p class="notice-desc">這是專屬於家㚬的小驚喜 嘻嘻😄。<br>等等長按星芒進行集氣歐~😇。</p>
+            <div class="dismiss-btn">🎊 開啟旅程 🎉</div>
+        </div>
+    </div>
+    
+    <div class="stars"></div>
+    <div class="aurora"></div>
+    
+    <!-- 背景音樂 -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="underneath.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="main-container">
+        <!-- 2. 互動階段 (已放大) -->
+        <div id="sync-stage">
+            <div class="instruction">凝聚 2026 的願望</div>
+            
+            <div class="star-wrapper">
+                <div class="new-year-decor">一氣呵成~~💟</div>
+                <div class="sparkle s1">✦</div>
+                <div class="sparkle s2">✦</div>
+                <div class="sparkle s3">✦</div>
+
+                <div class="star-container" id="interaction-area">
+                    <svg viewBox="0 0 512 512" class="sync-star">
+                        <path d="M256 0l67.4 188.6L512 256l-188.6 67.4L256 512l-67.4-188.6L0 256l188.6-67.4z"/>
+                    </svg>
+                    <div class="glow-circle"></div>
+                </div>
+            </div>
+
+            <div class="sync-bar-container"><div id="sync-progress"></div></div>
+        </div>
+
+        <!-- 3. 祝福階段 -->
+        <div id="message-stage" class="hide">
+            <div class="message-box">
+                <div id="letter-content"></div>
+            </div>
+            <div class="action-area">
+                <a href="fire.html" class="watch-btn">陪我看一場煙火吧 嘻嘻🤩</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="style.js"></script>
+</body>
+</html>
